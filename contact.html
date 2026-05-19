@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact EOD Consulting Limited – Schedule a confidential consultation or request a security assessment." />
+  <title>Contact – EOD Consulting Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root{--black:#0a0a0a;--deep:#111318;--gold:#c9a24e;--gold-light:#e8c97a;--cream:#f5f0e8;--muted:#8a8a8a;--white:#ffffff;--border:rgba(201,162,78,0.2);--border-dim:rgba(201,162,78,0.08)}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--cream);overflow-x:hidden}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 4rem;background:rgba(10,10,10,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .logo{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--gold);letter-spacing:.06em;text-decoration:none}
+    .logo span{color:var(--white)}
+    .nav-links{display:flex;gap:2.5rem;list-style:none}
+    .nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .25s}
+    .nav-links a:hover,.nav-links a.active{color:var(--gold)}
+    .nav-cta{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:.65rem 1.5rem;text-decoration:none;transition:background .2s}
+    .nav-cta:hover{background:var(--gold-light)}
+
+    .page-hero{padding:10rem 4rem 5rem;background:linear-gradient(160deg,rgba(201,162,78,0.06) 0%,transparent 50%),var(--deep);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+    .page-hero::before{content:'';position:absolute;top:-60px;right:-80px;width:500px;height:500px;border:1px solid rgba(201,162,78,0.07);border-radius:50%}
+    .breadcrumb{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+    .breadcrumb span{color:var(--muted)}
+    .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:700;line-height:1.05;color:var(--white);max-width:750px}
+    .page-hero h1 em{color:var(--gold);font-style:normal}
+    .page-hero .hero-sub{margin-top:1.5rem;font-size:1rem;font-weight:300;color:var(--muted);max-width:580px;line-height:1.8}
+    .divider-gold{width:60px;height:2px;background:var(--gold);margin:2rem 0}
+
+    /* CONTACT LAYOUT */
+    .contact-section{padding:6rem 4rem;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:6rem;align-items:start}
+
+    /* FORM */
+    .form-side h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--white);margin-bottom:.5rem}
+    .form-side p{font-size:.88rem;font-weight:300;color:var(--muted);line-height:1.75;margin-bottom:2.5rem}
+    .form-group{margin-bottom:1.5rem}
+    .form-group label{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:.6rem}
+    .form-group input,
+    .form-group select,
+    .form-group textarea{
+      width:100%;background:var(--deep);border:1px solid var(--border);color:var(--cream);
+      font-family:'DM Sans',sans-serif;font-size:.88rem;font-weight:300;
+      padding:.9rem 1.2rem;outline:none;transition:border-color .2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus{border-color:var(--gold)}
+    .form-group textarea{height:140px;resize:vertical}
+    .form-group select{appearance:none;cursor:pointer}
+    .form-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+    .form-note{font-size:.75rem;font-weight:300;color:#555;margin-top:1rem;line-height:1.6}
+    .submit-btn{width:100%;background:var(--gold);color:var(--black);border:none;font-family:'DM Sans',sans-serif;font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;padding:1.1rem;cursor:pointer;margin-top:.5rem;transition:background .2s}
+    .submit-btn:hover{background:var(--gold-light)}
+
+    /* INFO SIDE */
+    .info-side{}
+    .info-side h2{font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--white);margin-bottom:2rem}
+    .info-block{padding:1.8rem;border-left:2px solid var(--gold);background:rgba(201,162,78,0.03);margin-bottom:1.2rem}
+    .info-block h4{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+    .info-block p,.info-block address{font-size:.88rem;font-weight:300;color:var(--muted);line-height:1.8;font-style:normal}
+    .info-block a{color:var(--muted);text-decoration:none;transition:color .2s}
+    .info-block a:hover{color:var(--gold)}
+
+    .nda-note{margin-top:2.5rem;padding:2rem;border:1px solid var(--border-dim);background:rgba(201,162,78,0.02)}
+    .nda-note h4{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:600;color:var(--white);margin-bottom:.75rem}
+    .nda-note p{font-size:.82rem;font-weight:300;color:var(--muted);line-height:1.75}
+
+    footer{background:var(--deep);border-top:1px solid var(--border);padding:3rem 4rem}
+    .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem}
+    .f-logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);display:block;margin-bottom:.8rem}
+    .footer-brand p{font-size:.82rem;color:var(--muted);line-height:1.75}
+    .footer-col h5{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+    .footer-col ul{list-style:none}
+    .footer-col ul li{margin-bottom:.5rem}
+    .footer-col ul li a{font-size:.82rem;color:var(--muted);text-decoration:none;transition:color .2s}
+    .footer-col ul li a:hover{color:var(--gold)}
+    .footer-col address{font-style:normal;font-size:.82rem;color:var(--muted);line-height:1.8}
+    .footer-bottom{max-width:1200px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border-dim);display:flex;justify-content:space-between;font-size:.72rem;color:#555}
+
+    .fade-up{opacity:0;transform:translateY(28px);animation:fadeUp .7s ease forwards}
+    .delay-1{animation-delay:.15s}.delay-2{animation-delay:.3s}
+    @keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">EOD <span>CONSULTING</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
+    <li><a href="leadership.html">Leadership</a></li>
+    <li><a href="contact.html" class="active">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Request Consultation</a>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb">EOD Consulting <span>/ Contact</span></div>
+  <h1 class="fade-up">Begin a <em>Confidential</em> Conversation</h1>
+  <p class="hero-sub fade-up delay-1">Every engagement begins with a private consultation. Share your security requirements and our team will respond promptly and discreetly.</p>
+  <div class="divider-gold fade-up delay-2"></div>
+</div>
+
+<div class="contact-section">
+
+  <!-- FORM -->
+  <div class="form-side">
+    <h2>Schedule a Consultation</h2>
+    <p>Complete the form below and a member of our team will contact you within one business day. All enquiries are treated with strict confidentiality.</p>
+
+    <form action="mailto:contact@eodconsulting.com" method="post" enctype="text/plain">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" name="First Name" placeholder="Emeka" required />
+        </div>
+        <div class="form-group">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" name="Last Name" placeholder="Okonkwo" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="Email" placeholder="emeka@organisation.com" required />
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="Phone" placeholder="+234 800 000 0000" />
+      </div>
+      <div class="form-group">
+        <label for="org">Organisation</label>
+        <input type="text" id="org" name="Organisation" placeholder="Your organisation name" />
+      </div>
+      <div class="form-group">
+        <label for="service">Area of Interest</label>
+        <select id="service" name="Service">
+          <option value="" disabled selected>Select a service area</option>
+          <option>Intelligence &amp; Risk Management</option>
+          <option>Security Consulting &amp; Advisory</option>
+          <option>Physical Security Solutions</option>
+          <option>Cybersecurity &amp; Digital Protection</option>
+          <option>Forensic Investigation Services</option>
+          <option>Executive &amp; Corporate Protection</option>
+          <option>Human Capital Development &amp; Training</option>
+          <option>General Enquiry</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="message">Brief Description of Your Requirements</label>
+        <textarea id="message" name="Message" placeholder="Please describe your security challenge or requirements in brief..."></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Submit Enquiry</button>
+      <p class="form-note">🔒 All enquiries are strictly confidential. A mutual NDA can be arranged prior to any sensitive discussion.</p>
+    </form>
+  </div>
+
+  <!-- INFO -->
+  <div class="info-side">
+    <h2>Contact Information</h2>
+
+    <div class="info-block">
+      <h4>Office Address</h4>
+      <address>
+        No. 18 Bola Street,<br>
+        Anthony Village,<br>
+        Lagos State, Nigeria.
+      </address>
+    </div>
+
+    <div class="info-block">
+      <h4>Email</h4>
+      <p><a href="mailto:contact@eodconsulting.com">contact@eodconsulting.com</a></p>
+    </div>
+
+    <div class="info-block">
+      <h4>Website</h4>
+      <p><a href="http://www.eodconsulting.com">www.eodconsulting.com</a></p>
+    </div>
+
+    <div class="info-block">
+      <h4>Registration</h4>
+      <p>EOD Consulting Limited<br>RC 8220085</p>
+    </div>
+
+    <div class="nda-note">
+      <h4>Confidentiality Assured</h4>
+      <p>We understand that security matters require discretion. A mutual Non-Disclosure Agreement can be executed before any sensitive information is shared. All consultations are treated with the highest level of professional confidentiality.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">EOD CONSULTING LIMITED</span>
+      <p>Intelligence-Driven Security Solutions for governments, corporations, financial institutions, and private clients.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <address>No. 18 Bola Street,<br>Anthony Village,<br>Lagos State, Nigeria.<br><br>contact@eodconsulting.com<br>www.eodconsulting.com</address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EOD Consulting Limited. All Rights Reserved.</span>
+    <span>RC 8220085</span>
+  </div>
+</footer>
+</body>
+</html>

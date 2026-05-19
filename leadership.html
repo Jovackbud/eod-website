@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="EOD Consulting Limited – Leadership. Meet the founding partners behind our intelligence-driven security firm." />
+  <title>Leadership – EOD Consulting Limited</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root{--black:#0a0a0a;--deep:#111318;--gold:#c9a24e;--gold-light:#e8c97a;--cream:#f5f0e8;--muted:#8a8a8a;--white:#ffffff;--border:rgba(201,162,78,0.2);--border-dim:rgba(201,162,78,0.08)}
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--cream);overflow-x:hidden}
+    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 4rem;background:rgba(10,10,10,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+    .logo{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--gold);letter-spacing:.06em;text-decoration:none}
+    .logo span{color:var(--white)}
+    .nav-links{display:flex;gap:2.5rem;list-style:none}
+    .nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .25s}
+    .nav-links a:hover,.nav-links a.active{color:var(--gold)}
+    .nav-cta{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:.65rem 1.5rem;text-decoration:none;transition:background .2s}
+    .nav-cta:hover{background:var(--gold-light)}
+
+    .page-hero{padding:10rem 4rem 5rem;background:linear-gradient(160deg,rgba(201,162,78,0.06) 0%,transparent 50%),var(--deep);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+    .page-hero::before{content:'';position:absolute;top:-60px;right:-80px;width:500px;height:500px;border:1px solid rgba(201,162,78,0.07);border-radius:50%}
+    .breadcrumb{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+    .breadcrumb span{color:var(--muted)}
+    .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:700;line-height:1.05;color:var(--white);max-width:750px}
+    .page-hero h1 em{color:var(--gold);font-style:normal}
+    .page-hero .hero-sub{margin-top:1.5rem;font-size:1rem;font-weight:300;color:var(--muted);max-width:580px;line-height:1.8}
+    .divider-gold{width:60px;height:2px;background:var(--gold);margin:2rem 0}
+
+    /* LEADERSHIP PROFILES */
+    .leadership-section{padding:6rem 4rem;max-width:1100px;margin:0 auto}
+    .section-label{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem}
+    .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--white);line-height:1.12;margin-bottom:3.5rem}
+
+    .partner-block{display:grid;grid-template-columns:280px 1fr;gap:4rem;padding:4rem 0;border-bottom:1px solid var(--border-dim);align-items:start}
+    .partner-block:last-child{border-bottom:none}
+    .partner-sidebar{}
+    .partner-avatar{width:100%;aspect-ratio:1;background:linear-gradient(135deg,#1a1710,#2a2415);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;font-family:'Cormorant Garamond',serif;font-size:4rem;color:rgba(201,162,78,0.3)}
+    .partner-title{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
+    .partner-sidebar h2{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--white);line-height:1.2;margin-bottom:.3rem}
+    .partner-role{font-size:.82rem;font-weight:300;color:var(--muted);margin-bottom:1.5rem}
+    .partner-tags{display:flex;flex-direction:column;gap:.4rem}
+    .tag{font-size:.72rem;background:rgba(201,162,78,0.08);border:1px solid var(--border-dim);color:var(--gold);padding:.3rem .8rem;letter-spacing:.06em}
+
+    .partner-detail p{font-size:.9rem;font-weight:300;color:var(--muted);line-height:1.9;margin-bottom:1rem}
+    .expertise-list{margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
+    .exp-item{font-size:.8rem;font-weight:300;color:#9a9588;padding:.5rem 0;border-bottom:1px solid var(--border-dim);display:flex;gap:.6rem;align-items:flex-start}
+    .exp-item::before{content:'—';color:var(--gold);font-size:.7rem;flex-shrink:0;margin-top:.1rem}
+
+    /* CTA */
+    .cta-section{padding:6rem 4rem;text-align:center;background:radial-gradient(ellipse at center,rgba(201,162,78,0.08) 0%,transparent 65%),var(--black)}
+    .cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;color:var(--white);margin-bottom:1rem}
+    .cta-section p{font-size:.92rem;font-weight:300;color:var(--muted);max-width:480px;margin:0 auto 2.5rem;line-height:1.8}
+    .cta-btn{display:inline-block;background:var(--gold);color:var(--black);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;transition:background .2s}
+    .cta-btn:hover{background:var(--gold-light)}
+    .cta-btn-outline{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;margin-left:1rem;transition:all .2s}
+    .cta-btn-outline:hover{background:var(--gold);color:var(--black)}
+
+    footer{background:var(--deep);border-top:1px solid var(--border);padding:3rem 4rem}
+    .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem}
+    .f-logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);display:block;margin-bottom:.8rem}
+    .footer-brand p{font-size:.82rem;color:var(--muted);line-height:1.75}
+    .footer-col h5{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+    .footer-col ul{list-style:none}
+    .footer-col ul li{margin-bottom:.5rem}
+    .footer-col ul li a{font-size:.82rem;color:var(--muted);text-decoration:none;transition:color .2s}
+    .footer-col ul li a:hover{color:var(--gold)}
+    .footer-col address{font-style:normal;font-size:.82rem;color:var(--muted);line-height:1.8}
+    .footer-bottom{max-width:1200px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border-dim);display:flex;justify-content:space-between;font-size:.72rem;color:#555}
+
+    .fade-up{opacity:0;transform:translateY(28px);animation:fadeUp .7s ease forwards}
+    .delay-1{animation-delay:.15s}.delay-2{animation-delay:.3s}
+    @keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="logo">EOD <span>CONSULTING</span></a>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
+    <li><a href="leadership.html" class="active">Leadership</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <a href="contact.html" class="nav-cta">Request Consultation</a>
+</nav>
+
+<div class="page-hero">
+  <div class="breadcrumb">EOD Consulting <span>/ Leadership</span></div>
+  <h1 class="fade-up">Expertise Forged in <em>Real-World</em> Operations</h1>
+  <p class="hero-sub fade-up delay-1">Our founding partners bring decades of direct operational experience from Nigeria's Defence Intelligence Agency, the EFCC, US law enforcement, and the highest levels of corporate strategic leadership.</p>
+  <div class="divider-gold fade-up delay-2"></div>
+</div>
+
+<section class="leadership-section">
+  <p class="section-label">Founding Partners</p>
+  <h2 class="section-title">The People Behind EOD Consulting</h2>
+
+  <!-- PARTNER 1 -->
+  <div class="partner-block">
+    <div class="partner-sidebar">
+      <div class="partner-avatar">OUO</div>
+      <p class="partner-title">Founding Partner</p>
+      <h2>Dr. Osuofa Ukumo Oghenekome</h2>
+      <p class="partner-role">Strategic Intelligence &amp; Defence Expert</p>
+      <div class="partner-tags">
+        <span class="tag">Defence Intelligence Agency (DIA)</span>
+        <span class="tag">Counter-Terrorism</span>
+        <span class="tag">Strategic Studies</span>
+        <span class="tag">Security Psychology</span>
+      </div>
+    </div>
+    <div class="partner-detail">
+      <p>Dr. Osuofa Ukumo Oghenekome is a distinguished intelligence and security expert with over three decades of experience in defence intelligence, strategic security operations, and national security management.</p>
+      <p>He has held several leadership positions within the Defence Intelligence Agency (DIA), including operational and state-level leadership roles across multiple strategic locations in Nigeria — including Officer-in-Charge of operations at the Presidential Villa and the National Assembly.</p>
+      <p>His expertise spans intelligence operations, counter-terrorism, security strategy, surveillance operations, research and development, and security training. Dr. Osuofa possesses advanced academic qualifications in Strategic Studies, Legal Criminology, Security Psychology, and Management, alongside specialised international training in defence intelligence and national security.</p>
+      <div class="expertise-list">
+        <div class="exp-item">Defence intelligence operations</div>
+        <div class="exp-item">Counter-terrorism advisory</div>
+        <div class="exp-item">Strategic security planning</div>
+        <div class="exp-item">Surveillance operations</div>
+        <div class="exp-item">Security training and development</div>
+        <div class="exp-item">National security management</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PARTNER 2 -->
+  <div class="partner-block">
+    <div class="partner-sidebar">
+      <div class="partner-avatar">EE</div>
+      <p class="partner-title">Founding Partner</p>
+      <h2>Emmanuel Ebe</h2>
+      <p class="partner-role">Cybercrime &amp; Fraud Investigation Specialist</p>
+      <div class="partner-tags">
+        <span class="tag">EFCC – Advanced Fee Fraud Unit</span>
+        <span class="tag">US Law Enforcement</span>
+        <span class="tag">Cybercrime Investigation</span>
+        <span class="tag">Fraud Prevention</span>
+      </div>
+    </div>
+    <div class="partner-detail">
+      <p>Emmanuel Ebe is an experienced criminal justice and security professional with extensive operational experience across both the United States and Nigeria. He previously served in various law enforcement agencies in the United States before returning to Nigeria.</p>
+      <p>He became a founding director within the EFCC's Advanced Fee Fraud Unit — playing a key role in establishing Nigeria's institutional response to financial fraud and cybercrime. His US law enforcement background adds a critical international dimension to EOD's investigative capability.</p>
+      <p>His expertise includes cybercrime investigation, fraud prevention, intelligence operations, bugging and debugging technology, crime prevention, and due diligence investigations. Emmanuel has participated in numerous national and international security initiatives focused on fraud prevention and intelligence operations.</p>
+      <div class="expertise-list">
+        <div class="exp-item">Cybercrime investigation</div>
+        <div class="exp-item">Fraud detection and prevention</div>
+        <div class="exp-item">Intelligence operations</div>
+        <div class="exp-item">Bugging and debugging technology</div>
+        <div class="exp-item">Due diligence investigations</div>
+        <div class="exp-item">E-crime and 419 fraud</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PARTNER 3 -->
+  <div class="partner-block">
+    <div class="partner-sidebar">
+      <div class="partner-avatar">DMA</div>
+      <p class="partner-title">Founding Partner</p>
+      <h2>Dr. David Makanjuola Alaba</h2>
+      <p class="partner-role">Human Capital &amp; Strategic Development Specialist</p>
+      <div class="partner-tags">
+        <span class="tag">Economics &amp; Finance</span>
+        <span class="tag">Human Capital Development</span>
+        <span class="tag">Leadership Training</span>
+        <span class="tag">Organisational Strategy</span>
+      </div>
+    </div>
+    <div class="partner-detail">
+      <p>Dr. David Makanjuola Alaba is an economist, organisational strategist, and human capital development expert with over 30 years of extensive experience across finance, leadership development, project management, and organisational transformation.</p>
+      <p>His expertise supports the integration of organisational resilience, strategic planning, workforce development, and operational efficiency within EOD Consulting Limited's security and advisory framework. He represents the "soft" security dimension — ensuring that human systems are as robust and prepared as the physical and technical ones.</p>
+      <p>He has held leadership roles in financial institutions and consulting organisations while contributing significantly to business strategy, leadership training, mental health awareness, and organisational performance development.</p>
+      <div class="expertise-list">
+        <div class="exp-item">Leadership development</div>
+        <div class="exp-item">Organisational resilience</div>
+        <div class="exp-item">Mental health awareness</div>
+        <div class="exp-item">Strategic planning</div>
+        <div class="exp-item">Human capital management</div>
+        <div class="exp-item">Corporate restructuring</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<div class="cta-section">
+  <h2>Work Directly With Our Experts</h2>
+  <p>Schedule a confidential consultation with our founding partners to discuss your organisation's security requirements.</p>
+  <a href="contact.html" class="cta-btn">Contact Us</a>
+  <a href="services.html" class="cta-btn-outline">View Services</a>
+</div>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="f-logo">EOD CONSULTING LIMITED</span>
+      <p>Intelligence-Driven Security Solutions for governments, corporations, financial institutions, and private clients.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
+        <li><a href="leadership.html">Leadership</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <address>No. 18 Bola Street,<br>Anthony Village,<br>Lagos State, Nigeria.<br><br>contact@eodconsulting.com<br>www.eodconsulting.com</address>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EOD Consulting Limited. All Rights Reserved.</span>
+    <span>RC 8220085</span>
+  </div>
+</footer>
+</body>
+</html>
