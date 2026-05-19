@@ -4,48 +4,27 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="EOD Consulting Limited – Services. Intelligence, physical security, cybersecurity, forensic investigations, executive protection and training." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta property="og:title" content="Services – EOD Consulting Limited" />
+  <meta property="og:description" content="Comprehensive security services: intelligence, physical security, cybersecurity, forensic investigations, executive protection and training." />
+  <meta property="og:type" content="website" />
   <title>Services – EOD Consulting Limited</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
   <style>
-    :root{--black:#0a0a0a;--deep:#111318;--gold:#c9a24e;--gold-light:#e8c97a;--cream:#f5f0e8;--muted:#8a8a8a;--white:#ffffff;--border:rgba(201,162,78,0.2);--border-dim:rgba(201,162,78,0.08)}
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--cream);overflow-x:hidden}
-    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 4rem;background:rgba(10,10,10,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
-    .logo{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--gold);letter-spacing:.06em;text-decoration:none}
-    .logo span{color:var(--white)}
-    .nav-links{display:flex;gap:2.5rem;list-style:none}
-    .nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .25s}
-    .nav-links a:hover,.nav-links a.active{color:var(--gold)}
-    .nav-cta{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:.65rem 1.5rem;text-decoration:none;transition:background .2s}
-    .nav-cta:hover{background:var(--gold-light)}
-
-    .page-hero{padding:10rem 4rem 5rem;background:linear-gradient(160deg,rgba(201,162,78,0.06) 0%,transparent 50%),var(--deep);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
-    .page-hero::before{content:'';position:absolute;top:-60px;right:-80px;width:500px;height:500px;border:1px solid rgba(201,162,78,0.07);border-radius:50%}
-    .breadcrumb{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
-    .breadcrumb span{color:var(--muted)}
-    .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:700;line-height:1.05;color:var(--white);max-width:750px}
-    .page-hero h1 em{color:var(--gold);font-style:normal}
-    .page-hero .hero-sub{margin-top:1.5rem;font-size:1rem;font-weight:300;color:var(--muted);max-width:580px;line-height:1.8}
-    .divider-gold{width:60px;height:2px;background:var(--gold);margin:2rem 0}
-
-    /* SERVICES LIST */
     .services-section{padding:5rem 4rem;max-width:1200px;margin:0 auto}
-    .section-label{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem}
-    .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--white);line-height:1.12;margin-bottom:3rem}
     .service-block{display:grid;grid-template-columns:1fr 2fr;gap:4rem;padding:4rem 0;border-bottom:1px solid var(--border-dim);align-items:start}
     .service-block:last-child{border-bottom:none}
-    .svc-meta{}
-    .svc-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:rgba(201,162,78,0.12);line-height:1;margin-bottom:.5rem}
+    .svc-num{font-family:'Cormorant Garamond',serif;font-size:4rem;font-weight:700;color:rgba(201,162,78,.12);line-height:1;margin-bottom:.5rem}
     .svc-icon-lg{font-size:2.5rem;margin-bottom:.75rem}
     .svc-meta h3{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:600;color:var(--gold);line-height:1.2}
     .svc-detail p{font-size:.9rem;font-weight:300;color:var(--muted);line-height:1.85;margin-bottom:1.5rem}
     .svc-items{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
     .svc-item{font-size:.82rem;font-weight:300;color:#9a9588;padding:.5rem 0;border-bottom:1px solid var(--border-dim);display:flex;align-items:flex-start;gap:.6rem}
     .svc-item::before{content:'—';color:var(--gold);font-size:.7rem;flex-shrink:0;margin-top:.1rem}
-
-    /* INDUSTRIES */
     .industries-section{padding:5rem 4rem;background:var(--deep);border-top:1px solid var(--border)}
     .ind-inner{max-width:1200px;margin:0 auto}
     .ind-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1px;background:var(--border);margin-top:3rem}
@@ -53,46 +32,36 @@
     .ind-card:hover{background:#14181f}
     .ind-icon{font-size:2rem;margin-bottom:.75rem}
     .ind-card h4{font-family:'Cormorant Garamond',serif;font-size:1rem;font-weight:600;color:var(--white)}
-
-    /* CTA */
-    .cta-section{padding:6rem 4rem;text-align:center;background:radial-gradient(ellipse at center,rgba(201,162,78,0.08) 0%,transparent 65%),var(--black)}
-    .cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;color:var(--white);margin-bottom:1rem}
-    .cta-section p{font-size:.92rem;font-weight:300;color:var(--muted);max-width:480px;margin:0 auto 2.5rem;line-height:1.8}
-    .cta-btn{display:inline-block;background:var(--gold);color:var(--black);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;transition:background .2s}
-    .cta-btn:hover{background:var(--gold-light)}
-    .cta-btn-outline{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;margin-left:1rem;transition:all .2s}
-    .cta-btn-outline:hover{background:var(--gold);color:var(--black)}
-
-    footer{background:var(--deep);border-top:1px solid var(--border);padding:3rem 4rem}
-    .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem}
-    .f-logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);display:block;margin-bottom:.8rem}
-    .footer-brand p{font-size:.82rem;color:var(--muted);line-height:1.75}
-    .footer-col h5{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
-    .footer-col ul{list-style:none}
-    .footer-col ul li{margin-bottom:.5rem}
-    .footer-col ul li a{font-size:.82rem;color:var(--muted);text-decoration:none;transition:color .2s}
-    .footer-col ul li a:hover{color:var(--gold)}
-    .footer-col address{font-style:normal;font-size:.82rem;color:var(--muted);line-height:1.8}
-    .footer-bottom{max-width:1200px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border-dim);display:flex;justify-content:space-between;font-size:.72rem;color:#555}
-
-    .fade-up{opacity:0;transform:translateY(28px);animation:fadeUp .7s ease forwards}
-    .delay-1{animation-delay:.15s}.delay-2{animation-delay:.3s}
-    @keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+    @media(max-width:1024px){
+      .services-section{padding:4rem 2rem}
+      .service-block{gap:2rem}
+      .industries-section{padding:4rem 2rem}
+    }
+    @media(max-width:768px){
+      .services-section{padding:3rem 1.5rem}
+      .service-block{grid-template-columns:1fr;gap:1.5rem;padding:2.5rem 0}
+      .svc-items{grid-template-columns:1fr}
+      .industries-section{padding:3rem 1.5rem}
+      .ind-grid{grid-template-columns:repeat(2,1fr)}
+    }
   </style>
 </head>
 <body>
 
 <nav>
   <a href="index.html" class="logo">EOD <span>CONSULTING</span></a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html" class="active">Services</a></li>
-    <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
-    <li><a href="leadership.html">Leadership</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <a href="contact.html" class="nav-cta">Request Consultation</a>
+  <div class="nav-menu">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html" class="active">Services</a></li>
+      <li><a href="clients.html">Clients</a></li>
+      <li><a href="leadership.html">Leadership</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Request Consultation</a>
+  </div>
+  <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </nav>
 
 <div class="page-hero">
@@ -107,11 +76,7 @@
   <h2 class="section-title">Our Core Services</h2>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">01</div>
-      <div class="svc-icon-lg">🔍</div>
-      <h3>Intelligence &amp; Risk Management</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">01</div><div class="svc-icon-lg">🔍</div><h3>Intelligence &amp; Risk Management</h3></div>
     <div class="svc-detail">
       <p>We provide strategic intelligence services designed to help organisations identify, assess, and mitigate security threats proactively — before they escalate into crises. Our intelligence approach is rooted in decades of operational defence and law enforcement experience.</p>
       <div class="svc-items">
@@ -126,11 +91,7 @@
   </div>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">02</div>
-      <div class="svc-icon-lg">📋</div>
-      <h3>Security Consulting &amp; Advisory</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">02</div><div class="svc-icon-lg">📋</div><h3>Security Consulting &amp; Advisory</h3></div>
     <div class="svc-detail">
       <p>We help organisations strengthen their security architecture through strategic advisory, audit-driven planning, and governance frameworks that align with operational realities and compliance requirements.</p>
       <div class="svc-items">
@@ -145,49 +106,38 @@
   </div>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">03</div>
-      <div class="svc-icon-lg">🛡️</div>
-      <h3>Physical Security Solutions</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">03</div><div class="svc-icon-lg">🛡️</div><h3>Physical Security Solutions</h3></div>
     <div class="svc-detail">
       <p>We provide professional physical security solutions designed to protect facilities, personnel, infrastructure, and sensitive operations — combining human expertise with advanced technology deployment.</p>
       <div class="svc-items">
         <div class="svc-item">Armed and unarmed security personnel</div>
-        <div class="svc-item">Facility security planning</div>
-        <div class="svc-item">CCTV surveillance systems</div>
-        <div class="svc-item">Biometric access control</div>
-        <div class="svc-item">Perimeter protection systems</div>
-        <div class="svc-item">Intrusion detection systems</div>
+        <div class="svc-item">Facility security planning and management</div>
+        <div class="svc-item">CCTV surveillance systems (HD, PTZ, NVR/DVR, remote monitoring)</div>
+        <div class="svc-item">Biometric access control systems</div>
+        <div class="svc-item">Perimeter protection and intrusion detection systems</div>
+        <div class="svc-item">Security communication systems</div>
       </div>
     </div>
   </div>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">04</div>
-      <div class="svc-icon-lg">💻</div>
-      <h3>Cybersecurity &amp; Digital Protection</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">04</div><div class="svc-icon-lg">💻</div><h3>Cybersecurity &amp; Digital Protection</h3></div>
     <div class="svc-detail">
       <p>Our cybersecurity services protect digital infrastructure, sensitive information, and operational systems from evolving cyber threats, fraud, and e-crime — drawing on our partners' direct experience in cybercrime investigation.</p>
       <div class="svc-items">
         <div class="svc-item">Cyber risk assessments</div>
         <div class="svc-item">Network security monitoring</div>
         <div class="svc-item">Digital threat detection</div>
-        <div class="svc-item">Fraud investigation</div>
-        <div class="svc-item">E-crime investigations</div>
+        <div class="svc-item">Fraud investigation and prevention</div>
+        <div class="svc-item">E-crime and 419 investigations</div>
+        <div class="svc-item">Incident response support</div>
         <div class="svc-item">Cybersecurity advisory</div>
       </div>
     </div>
   </div>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">05</div>
-      <div class="svc-icon-lg">🔬</div>
-      <h3>Forensic Investigation Services</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">05</div><div class="svc-icon-lg">🔬</div><h3>Forensic Investigation Services</h3></div>
     <div class="svc-detail">
       <p>We conduct detailed investigations into fraud, corruption, cybercrime, and financial misconduct — providing organisations and legal teams with evidence-based findings that can withstand professional and legal scrutiny.</p>
       <div class="svc-items">
@@ -202,15 +152,11 @@
   </div>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">06</div>
-      <div class="svc-icon-lg">🚗</div>
-      <h3>Executive &amp; Corporate Protection</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">06</div><div class="svc-icon-lg">🚗</div><h3>Executive &amp; Corporate Protection</h3></div>
     <div class="svc-detail">
       <p>We provide discreet and professional protection services for executives, high-profile individuals, and corporate operations — combining advance planning, intelligence analysis, and close protection expertise.</p>
       <div class="svc-items">
-        <div class="svc-item">Executive protection</div>
+        <div class="svc-item">Executive protection and close protection</div>
         <div class="svc-item">VIP security management</div>
         <div class="svc-item">Secure transport coordination</div>
         <div class="svc-item">Residential security enhancement</div>
@@ -221,27 +167,22 @@
   </div>
 
   <div class="service-block">
-    <div class="svc-meta">
-      <div class="svc-num">07</div>
-      <div class="svc-icon-lg">🎓</div>
-      <h3>Human Capital Development &amp; Training</h3>
-    </div>
+    <div class="svc-meta"><div class="svc-num">07</div><div class="svc-icon-lg">🎓</div><h3>Human Capital Development &amp; Training</h3></div>
     <div class="svc-detail">
       <p>We provide professional development and specialised training programmes designed to strengthen organisational resilience, leadership capability, security awareness, and operational preparedness.</p>
       <div class="svc-items">
-        <div class="svc-item">Leadership development</div>
+        <div class="svc-item">Leadership development programmes</div>
         <div class="svc-item">Security management training</div>
         <div class="svc-item">Crisis response training</div>
         <div class="svc-item">Mental health awareness</div>
         <div class="svc-item">Cybersecurity awareness training</div>
+        <div class="svc-item">Security technology operations training</div>
         <div class="svc-item">Capacity building programmes</div>
       </div>
     </div>
   </div>
-
 </section>
 
-<!-- INDUSTRIES -->
 <div class="industries-section">
   <div class="ind-inner">
     <p class="section-label">Sectors We Serve</p>
@@ -265,7 +206,7 @@
   <h2>Discuss Your Security Needs</h2>
   <p>Every engagement begins with a confidential consultation. Tell us your challenges — we will design the right solution.</p>
   <a href="contact.html" class="cta-btn">Request a Consultation</a>
-  <a href="EOD_Clients_Page_Final.html" class="cta-btn-outline">See Our Clients</a>
+  <a href="clients.html" class="cta-btn-outline">See Our Clients</a>
 </div>
 
 <footer>
@@ -280,14 +221,14 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About Us</a></li>
         <li><a href="services.html">Services</a></li>
-        <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
+        <li><a href="clients.html">Clients</a></li>
         <li><a href="leadership.html">Leadership</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h5>Contact</h5>
-      <address>No. 18 Bola Street,<br>Anthony Village,<br>Lagos State, Nigeria.<br><br>contact@eodconsulting.com<br>www.eodconsulting.com</address>
+      <address>No. 18 Bola Street,<br>Anthony Village,<br>Lagos State, Nigeria.<br><br>eodiscuss25@gmail.com<br>www.eodconsulting.com</address>
     </div>
   </div>
   <div class="footer-bottom">
@@ -295,5 +236,7 @@
     <span>RC 8220085</span>
   </div>
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>

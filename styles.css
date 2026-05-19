@@ -1,0 +1,96 @@
+:root{--black:#0a0a0a;--deep:#111318;--gold:#c9a24e;--gold-light:#e8c97a;--cream:#f5f0e8;--muted:#8a8a8a;--white:#fff;--border:rgba(201,162,78,.2);--border-dim:rgba(201,162,78,.08)}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--cream);overflow-x:hidden}
+.hidden{display:none}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 4rem;background:rgba(10,10,10,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+.logo{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--gold);letter-spacing:.06em;text-decoration:none}
+.logo span{color:var(--white)}
+.nav-menu{display:flex;align-items:center;gap:2.5rem}
+.nav-links{display:flex;gap:2.5rem;list-style:none}
+.nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--gold)}
+.nav-cta{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:.65rem 1.5rem;text-decoration:none;transition:background .2s;white-space:nowrap}
+.nav-cta:hover{background:var(--gold-light)}
+.menu-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none;z-index:101}
+.menu-toggle span{display:block;width:24px;height:2px;background:var(--gold);transition:transform .3s,opacity .3s}
+.menu-toggle.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.menu-toggle.open span:nth-child(2){opacity:0}
+.menu-toggle.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* PAGE HERO (sub-pages) */
+.page-hero{padding:10rem 4rem 5rem;background:linear-gradient(160deg,rgba(201,162,78,.06) 0%,transparent 50%),var(--deep);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;top:-60px;right:-80px;width:500px;height:500px;border:1px solid rgba(201,162,78,.07);border-radius:50%}
+.breadcrumb{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
+.breadcrumb span{color:var(--muted)}
+.page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:700;line-height:1.05;color:var(--white);max-width:750px}
+.page-hero h1 em{color:var(--gold);font-style:normal}
+.page-hero .hero-sub{margin-top:1.5rem;font-size:1rem;font-weight:300;color:var(--muted);max-width:580px;line-height:1.8}
+.divider-gold{width:60px;height:2px;background:var(--gold);margin:2rem 0}
+
+/* SECTION LABELS */
+.section-label{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem}
+.section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--white);line-height:1.12;margin-bottom:3rem}
+
+/* BUTTONS */
+.cta-btn{display:inline-block;background:var(--gold);color:var(--black);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;transition:background .2s}
+.cta-btn:hover{background:var(--gold-light)}
+.cta-btn-outline{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;transition:all .2s}
+.cta-btn-outline:hover{background:var(--gold);color:var(--black)}
+
+/* CTA SECTION */
+.cta-section{padding:6rem 4rem;text-align:center;background:radial-gradient(ellipse at center,rgba(201,162,78,.08) 0%,transparent 65%),var(--black)}
+.cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;color:var(--white);margin-bottom:1rem}
+.cta-section p{font-size:.92rem;font-weight:300;color:var(--muted);max-width:480px;margin:0 auto 2.5rem;line-height:1.8}
+.cta-section .cta-btn-outline{margin-left:1rem}
+
+/* FOOTER */
+footer{background:var(--deep);border-top:1px solid var(--border);padding:3rem 4rem}
+.footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem}
+.f-logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);display:block;margin-bottom:.8rem}
+.footer-brand p{font-size:.82rem;color:var(--muted);line-height:1.75}
+.footer-col h5{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:.5rem}
+.footer-col ul li a{font-size:.82rem;color:var(--muted);text-decoration:none;transition:color .2s}
+.footer-col ul li a:hover{color:var(--gold)}
+.footer-col address{font-style:normal;font-size:.82rem;color:var(--muted);line-height:1.8}
+.footer-bottom{max-width:1200px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border-dim);display:flex;justify-content:space-between;font-size:.72rem;color:#555}
+
+/* ANIMATIONS */
+.fade-up{opacity:0;transform:translateY(28px);animation:fadeUp .7s ease forwards}
+.delay-1{animation-delay:.15s}.delay-2{animation-delay:.3s}.delay-3{animation-delay:.45s}
+@keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+
+/* RESPONSIVE — TABLET */
+@media(max-width:1024px){
+  nav{padding:1.2rem 2rem}
+  .page-hero{padding:8rem 2rem 4rem}
+  .cta-section{padding:5rem 2rem}
+  footer{padding:2.5rem 2rem}
+  .footer-inner{grid-template-columns:1fr 1fr;gap:2rem}
+}
+
+/* RESPONSIVE — MOBILE */
+@media(max-width:768px){
+  nav{padding:1rem 1.5rem}
+  .menu-toggle{display:flex}
+  .nav-menu{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(10,10,10,.98);flex-direction:column;align-items:center;justify-content:center;gap:2.5rem;opacity:0;pointer-events:none;transition:opacity .3s;z-index:99}
+  .nav-menu.open{opacity:1;pointer-events:all}
+  .nav-links{flex-direction:column;align-items:center;gap:1.8rem}
+  .nav-links a{font-size:.9rem}
+  .nav-cta{margin-top:.5rem}
+  .page-hero{padding:7rem 1.5rem 3rem}
+  .page-hero h1{font-size:clamp(2.2rem,8vw,3.5rem)}
+  .page-hero .hero-sub{font-size:.9rem}
+  .section-title{font-size:1.8rem;margin-bottom:2rem}
+  .cta-section{padding:4rem 1.5rem}
+  .cta-section h2{font-size:1.8rem}
+  .cta-section .cta-btn-outline{margin-left:0;margin-top:.75rem}
+  .cta-btn,.cta-btn-outline{display:block;text-align:center;width:100%;max-width:320px;margin-left:auto;margin-right:auto}
+  footer{padding:2rem 1.5rem}
+  .footer-inner{grid-template-columns:1fr;gap:2rem}
+  .footer-bottom{flex-direction:column;gap:.5rem;align-items:center;text-align:center}
+}

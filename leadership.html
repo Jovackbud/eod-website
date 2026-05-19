@@ -4,91 +4,58 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="EOD Consulting Limited – Leadership. Meet the founding partners behind our intelligence-driven security firm." />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta property="og:title" content="Leadership – EOD Consulting Limited" />
+  <meta property="og:description" content="Meet the founding partners behind EOD Consulting's intelligence-driven security solutions." />
+  <meta property="og:type" content="website" />
   <title>Leadership – EOD Consulting Limited</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
   <style>
-    :root{--black:#0a0a0a;--deep:#111318;--gold:#c9a24e;--gold-light:#e8c97a;--cream:#f5f0e8;--muted:#8a8a8a;--white:#ffffff;--border:rgba(201,162,78,0.2);--border-dim:rgba(201,162,78,0.08)}
-    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:'DM Sans',sans-serif;background:var(--black);color:var(--cream);overflow-x:hidden}
-    nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:1.4rem 4rem;background:rgba(10,10,10,0.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
-    .logo{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--gold);letter-spacing:.06em;text-decoration:none}
-    .logo span{color:var(--white)}
-    .nav-links{display:flex;gap:2.5rem;list-style:none}
-    .nav-links a{font-size:.75rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-decoration:none;transition:color .25s}
-    .nav-links a:hover,.nav-links a.active{color:var(--gold)}
-    .nav-cta{font-size:.72rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--black);background:var(--gold);padding:.65rem 1.5rem;text-decoration:none;transition:background .2s}
-    .nav-cta:hover{background:var(--gold-light)}
-
-    .page-hero{padding:10rem 4rem 5rem;background:linear-gradient(160deg,rgba(201,162,78,0.06) 0%,transparent 50%),var(--deep);border-bottom:1px solid var(--border);position:relative;overflow:hidden}
-    .page-hero::before{content:'';position:absolute;top:-60px;right:-80px;width:500px;height:500px;border:1px solid rgba(201,162,78,0.07);border-radius:50%}
-    .breadcrumb{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1.5rem}
-    .breadcrumb span{color:var(--muted)}
-    .page-hero h1{font-family:'Cormorant Garamond',serif;font-size:clamp(3rem,6vw,5.5rem);font-weight:700;line-height:1.05;color:var(--white);max-width:750px}
-    .page-hero h1 em{color:var(--gold);font-style:normal}
-    .page-hero .hero-sub{margin-top:1.5rem;font-size:1rem;font-weight:300;color:var(--muted);max-width:580px;line-height:1.8}
-    .divider-gold{width:60px;height:2px;background:var(--gold);margin:2rem 0}
-
-    /* LEADERSHIP PROFILES */
     .leadership-section{padding:6rem 4rem;max-width:1100px;margin:0 auto}
-    .section-label{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:.75rem}
-    .section-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,3.5vw,3rem);font-weight:700;color:var(--white);line-height:1.12;margin-bottom:3.5rem}
-
     .partner-block{display:grid;grid-template-columns:280px 1fr;gap:4rem;padding:4rem 0;border-bottom:1px solid var(--border-dim);align-items:start}
     .partner-block:last-child{border-bottom:none}
-    .partner-sidebar{}
-    .partner-avatar{width:100%;aspect-ratio:1;background:linear-gradient(135deg,#1a1710,#2a2415);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;font-family:'Cormorant Garamond',serif;font-size:4rem;color:rgba(201,162,78,0.3)}
+    .partner-avatar{width:100%;aspect-ratio:1;background:linear-gradient(135deg,#1a1710,#2a2415);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:1.5rem;font-family:'Cormorant Garamond',serif;font-size:4rem;color:rgba(201,162,78,.3)}
     .partner-title{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.5rem}
     .partner-sidebar h2{font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-weight:700;color:var(--white);line-height:1.2;margin-bottom:.3rem}
     .partner-role{font-size:.82rem;font-weight:300;color:var(--muted);margin-bottom:1.5rem}
     .partner-tags{display:flex;flex-direction:column;gap:.4rem}
-    .tag{font-size:.72rem;background:rgba(201,162,78,0.08);border:1px solid var(--border-dim);color:var(--gold);padding:.3rem .8rem;letter-spacing:.06em}
-
+    .tag{font-size:.72rem;background:rgba(201,162,78,.08);border:1px solid var(--border-dim);color:var(--gold);padding:.3rem .8rem;letter-spacing:.06em}
     .partner-detail p{font-size:.9rem;font-weight:300;color:var(--muted);line-height:1.9;margin-bottom:1rem}
     .expertise-list{margin-top:1.5rem;display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
     .exp-item{font-size:.8rem;font-weight:300;color:#9a9588;padding:.5rem 0;border-bottom:1px solid var(--border-dim);display:flex;gap:.6rem;align-items:flex-start}
     .exp-item::before{content:'—';color:var(--gold);font-size:.7rem;flex-shrink:0;margin-top:.1rem}
-
-    /* CTA */
-    .cta-section{padding:6rem 4rem;text-align:center;background:radial-gradient(ellipse at center,rgba(201,162,78,0.08) 0%,transparent 65%),var(--black)}
-    .cta-section h2{font-family:'Cormorant Garamond',serif;font-size:clamp(2rem,4vw,3.5rem);font-weight:700;color:var(--white);margin-bottom:1rem}
-    .cta-section p{font-size:.92rem;font-weight:300;color:var(--muted);max-width:480px;margin:0 auto 2.5rem;line-height:1.8}
-    .cta-btn{display:inline-block;background:var(--gold);color:var(--black);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;transition:background .2s}
-    .cta-btn:hover{background:var(--gold-light)}
-    .cta-btn-outline{display:inline-block;border:1px solid var(--gold);color:var(--gold);font-size:.75rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:1rem 2.8rem;margin-left:1rem;transition:all .2s}
-    .cta-btn-outline:hover{background:var(--gold);color:var(--black)}
-
-    footer{background:var(--deep);border-top:1px solid var(--border);padding:3rem 4rem}
-    .footer-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:3rem}
-    .f-logo{font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--gold);display:block;margin-bottom:.8rem}
-    .footer-brand p{font-size:.82rem;color:var(--muted);line-height:1.75}
-    .footer-col h5{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem}
-    .footer-col ul{list-style:none}
-    .footer-col ul li{margin-bottom:.5rem}
-    .footer-col ul li a{font-size:.82rem;color:var(--muted);text-decoration:none;transition:color .2s}
-    .footer-col ul li a:hover{color:var(--gold)}
-    .footer-col address{font-style:normal;font-size:.82rem;color:var(--muted);line-height:1.8}
-    .footer-bottom{max-width:1200px;margin:2rem auto 0;padding-top:1.5rem;border-top:1px solid var(--border-dim);display:flex;justify-content:space-between;font-size:.72rem;color:#555}
-
-    .fade-up{opacity:0;transform:translateY(28px);animation:fadeUp .7s ease forwards}
-    .delay-1{animation-delay:.15s}.delay-2{animation-delay:.3s}
-    @keyframes fadeUp{to{opacity:1;transform:translateY(0)}}
+    @media(max-width:1024px){
+      .leadership-section{padding:4rem 2rem}
+      .partner-block{gap:2rem}
+    }
+    @media(max-width:768px){
+      .leadership-section{padding:3rem 1.5rem}
+      .partner-block{grid-template-columns:1fr;gap:1.5rem;padding:2.5rem 0}
+      .partner-avatar{max-width:200px}
+      .expertise-list{grid-template-columns:1fr}
+    }
   </style>
 </head>
 <body>
 
 <nav>
   <a href="index.html" class="logo">EOD <span>CONSULTING</span></a>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li><a href="about.html">About</a></li>
-    <li><a href="services.html">Services</a></li>
-    <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
-    <li><a href="leadership.html" class="active">Leadership</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-  <a href="contact.html" class="nav-cta">Request Consultation</a>
+  <div class="nav-menu">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="clients.html">Clients</a></li>
+      <li><a href="leadership.html" class="active">Leadership</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="nav-cta">Request Consultation</a>
+  </div>
+  <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
 </nav>
 
 <div class="page-hero">
@@ -148,7 +115,7 @@
     <div class="partner-detail">
       <p>Emmanuel Ebe is an experienced criminal justice and security professional with extensive operational experience across both the United States and Nigeria. He previously served in various law enforcement agencies in the United States before returning to Nigeria.</p>
       <p>He became a founding director within the EFCC's Advanced Fee Fraud Unit — playing a key role in establishing Nigeria's institutional response to financial fraud and cybercrime. His US law enforcement background adds a critical international dimension to EOD's investigative capability.</p>
-      <p>His expertise includes cybercrime investigation, fraud prevention, intelligence operations, bugging and debugging technology, crime prevention, and due diligence investigations. Emmanuel has participated in numerous national and international security initiatives focused on fraud prevention and intelligence operations.</p>
+      <p>His expertise includes cybercrime investigation, fraud prevention, intelligence operations, bugging and debugging technology, crime prevention, and due diligence investigations.</p>
       <div class="expertise-list">
         <div class="exp-item">Cybercrime investigation</div>
         <div class="exp-item">Fraud detection and prevention</div>
@@ -188,7 +155,6 @@
       </div>
     </div>
   </div>
-
 </section>
 
 <div class="cta-section">
@@ -210,14 +176,14 @@
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About Us</a></li>
         <li><a href="services.html">Services</a></li>
-        <li><a href="EOD_Clients_Page_Final.html">Clients</a></li>
+        <li><a href="clients.html">Clients</a></li>
         <li><a href="leadership.html">Leadership</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </div>
     <div class="footer-col">
       <h5>Contact</h5>
-      <address>No. 18 Bola Street,<br>Anthony Village,<br>Lagos State, Nigeria.<br><br>contact@eodconsulting.com<br>www.eodconsulting.com</address>
+      <address>No. 18 Bola Street,<br>Anthony Village,<br>Lagos State, Nigeria.<br><br>eodiscuss25@gmail.com<br>www.eodconsulting.com</address>
     </div>
   </div>
   <div class="footer-bottom">
@@ -225,5 +191,7 @@
     <span>RC 8220085</span>
   </div>
 </footer>
+
+<script src="script.js"></script>
 </body>
 </html>
